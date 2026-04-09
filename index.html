@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLUBOFERTAS | Produto</title>
+
+<style>
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(180deg, #f1f5f9, #e2e8f0);
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #2563eb, #1e40af);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* LOGO */
+.logo-img {
+    height: 150px;
+    transition: 0.8s;
+}
+
+.logo-img:hover {
+    transform: scale(1.08);
+}
+
+/* TEXTO MARCA */
+.logo-text {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.logo-text span {
+    color: #facc15;
+}
+
+/* ANÚNCIOS */
+.ad {
+    background: white;
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    color: #94a3b8;
+    font-size: 12px;
+    max-width: 970px;
+    border: 2px dashed #cbd5f5;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* BADGE */
+.badge {
+    background: #ef4444;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: auto;
+    display: block;
+    width: fit-content;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* IMAGEM */
+.product-img {
+    width: 100%;
+    max-width: 350px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.product-img:hover {
+    transform: scale(1.08);
+}
+
+/* TEXTO */
+h1 {
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+/* PREÇO */
+.price {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: #16a34a;
+    margin: 10px 0;
+}
+
+.old-price {
+    text-align: center;
+    color: #94a3b8;
+    text-decoration: line-through;
+}
+
+/* BOTÃO */
+.buy-btn {
+    display: block;
+    text-align: center;
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    color: white;
+    padding: 18px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 18px;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.buy-btn:hover {
+    transform: scale(1.07);
+}
+
+/* WHATS */
+.group-box {
+    margin-top: 40px;
+    text-align: center;
+    background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #22c55e;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.group-btn {
+    background: #25D366;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    font-size: 18px;
+    margin-top: 10px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="https://i.imgur.com/bHeFccB.png" class="logo-img">
+    <div class="logo-text">Club<span>Ofertas</span></div>
+</header>
+
+<div class="ad">ANÚNCIO TOPO</div>
+
+<div class="container">
+
+    <div class="badge">🔥 SUPER OFERTA</div>
+
+    <h1>Cesto de Roupa Dobrável</h1>
+
+    <img src="https://m.media-amazon.com/images/I/61Q+gqvFZML._AC_SL1500_.jpg" class="product-img">
+
+    <div class="ad">ANÚNCIO</div>
+
+    <p style="text-align:center; color:#475569;">
+    Dobrável, resistente e ocupa pouco espaço. Ideal para banheiro e lavanderia.
+    </p>
+
+    <div class="old-price">De R$ 89,90</div>
+    <div class="price">💰 R$ 49,90</div>
+
+    <a href="https://www.amazon.com.br/Cesto-Roupa-Forrado-Banheiro-Lavanderia/dp/B0C8P9Q9P5" target="_blank" class="buy-btn">
+        🛒 COMPRAR AGORA
+    </a>
+
+    <div class="ad">ANÚNCIO FINAL</div>
+
+    <div class="group-box">
+        <h3>🔥 NOVAS OFERTAS TODOS OS DIAS!</h3>
+        <p></p>
+        <a href="https://chat.whatsapp.com/FOABtRoYzO5AnpXe9HKr5A" target="_blank" class="group-btn">
+            🚀 GRUPO WHATSAPP
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
